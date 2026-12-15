@@ -17,14 +17,18 @@
 
 ## the philosophy
 
-I hack systems: I take them apart until their hidden assumptions become visible, then recombine what I learn into something sharper.
+What bothers me is how quickly constructed systems become accepted as reality.
 
-That instinct runs through everything I build. Research gives it discipline. Code gives it form. Traces and failure analysis keep it honest. I move between models, algorithms, distributed systems and physical interfaces because the interesting part is rarely confined to one layer.
+A rule is introduced because it is convenient to administer. A metric is introduced because judgment is difficult to scale. A platform promises convenience, then quietly turns dependence into normality. Eventually people defend structures they never chose, using standards they never questioned, because obedience has been renamed professionalism and conformity has been made to look rational.
+
+That is the pattern I keep running into — in technology, institutions and society. We build abstractions to serve people, then start reshaping people to serve the abstractions.
 
 > ### rules are defaults, not truth.
-> I am scientific in method, but free in thought. Evidence matters. So does refusing to confuse convention with reality.
+> I am scientific in method, but free in thought. Evidence matters precisely because authority, convention and repetition do not turn an assumption into truth.
 
-I build to make hidden machinery inspectable — models, algorithms, distributed systems, simulations, physical interfaces. Not everything I build belongs in public. The work shown here is the **proof layer**: enough to demonstrate range and depth without turning private research, university infrastructure or unfinished ideas into portfolio theatre.
+I do not want technology that merely makes people easier to measure, predict, manage or replace. I want systems that expand autonomy, expose their mechanisms and remain open to being challenged. That is why I hack systems: I take them apart until their hidden assumptions become visible, then recombine what I learn into something sharper.
+
+Research gives that instinct discipline. Code gives it form. Traces and failure analysis keep it honest. The work shown here is the public **proof layer**; the rest stays private until visibility actually serves a purpose.
 
 ```text
 observe the surface  →  trace the mechanism  →  question the default  →  build the evidence
@@ -149,9 +153,11 @@ Only owned code, safe data and self-contained demonstrations make that transitio
 
 ## `scryx`
 
-`scryx` is my public signature: the system hacker, researcher and builder behind the artifacts on this page.
+`scryx` is my public signature: the part of me that refuses to accept a system merely because it already exists.
 
-I open black boxes. I follow signals across abstraction boundaries. I test where systems break, question the assumptions they inherited and build interfaces that expose what would otherwise stay hidden. I care about intelligence and control, autonomy and convenience, models and the realities they compress.
+I open black boxes. I follow signals across abstraction boundaries. I test where systems break, question the assumptions they inherited and build interfaces that expose what would otherwise stay hidden. I care about intelligence without surrendering control, convenience without trading away autonomy, and models without forgetting the realities they compress.
+
+Rebellion as an aesthetic is easy. The uncomfortable part is noticing when something everyone calls normal is actually absurd — and then refusing to pretend otherwise.
 
 The world is full of defaults inherited from people, institutions and machines. I inspect them, keep the ones that survive contact with evidence, and rewrite the ones that do not.
 
