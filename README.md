@@ -1,136 +1,114 @@
 <div align="center">
 
-<sub>scryx / ScDomi</sub>
+<sub>scryx / Dominik Schwagerl</sub>
 
-# inside, made visible.
+# rules are defaults, not truth.
 
-**I build AI systems, simulations and interfaces that make complex things inspectable.**
+**scientific in method. free in thought.**
 
-[![scryx](https://img.shields.io/badge/ENTER_SCRYX-050505?style=for-the-badge&logo=githubpages&logoColor=00FF9C)](https://scdomi.github.io/)
-[![research](https://img.shields.io/badge/RESEARCH-050505?style=for-the-badge&logo=semanticweb&logoColor=8B5CF6)](https://aclanthology.org/people/dominik-schwagerl/)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-1900%2B_SOLVED-050505?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ScDomi/)
+I build across machine intelligence, data, algorithms and physical systems — looking past the interface until the assumptions underneath become visible.
 
-```text
-models ──► traces ──► interfaces
-   │                      │
-   └──── proof over posture ┘
-```
-
-<sub>rules are defaults, not truth.</sub>
+[![EMNLP 2025](https://img.shields.io/badge/EMNLP_2025-PUBLISHED-050505?style=for-the-badge&logo=semanticweb&logoColor=8B5CF6)](https://aclanthology.org/2025.findings-emnlp.605/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-3300%2B_SOLVED-050505?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ScDomi/)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-SCRYX-050505?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/scdomi)
 
 </div>
 
 ---
 
-I am interested in the layer beneath the output: how a model learns, how a system fails, what evidence survives, and whether an interface helps you see any of it.
+I care about the machinery beneath the label: how a model learns, where a system fails, which rules shape its behaviour, and what happens when those rules are changed.
 
-> **rules are defaults, not truth.**<br>
-> Defaults are useful until they hide the system. Then I open the box.
+Science gives me a way to test reality. It does not tell me where thought has to stop.
 
-This profile is the curated evidence layer. The broader system lives at **[scryx](https://scdomi.github.io/)**.
-
-```text
-01  surface   look past the label
-02  pattern   find what repeats
-03  fork      edit the default
-04  evidence  make the thought inspectable
-```
-
-## currently building
-
-<table>
-<tr>
-<td width="58%" valign="top">
-
-### [Deep Time](https://github.com/ScDomi/deep-time)
-
-A deterministic evolution observatory where tiny interventions reshape a million years of natural history.
-
-Seeded worlds, spatial biomes, heritable traits, speciation, extinction and an inspectable phylogenetic record — built as a browser simulation with a testable engine beneath the interface.
-
-`TypeScript` `React` `procedural simulation` `deterministic systems`
-
-</td>
-<td width="42%" valign="top">
-
-<a href="https://github.com/ScDomi/deep-time">
-  <img alt="Deep Time simulation interface" src="https://raw.githubusercontent.com/ScDomi/deep-time/main/docs/images/deep-time-dt02.png">
-</a>
-
-</td>
-</tr>
-</table>
-
-## selected artifacts
+## proof, not positioning
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [Renewable Energy Analytics](https://github.com/ScDomi/renewable-energy-analytics)
+### [EMNLP 2025](https://aclanthology.org/2025.findings-emnlp.605/)
 
-German electricity generation, renewable growth and solar forecasting — told through data rather than dashboard confetti.
+Co-author of **“On the Effectiveness of Prompt-Moderated LLMs for Math Tutoring at the Tertiary Level.”**
 
-`Python` `pandas` `forecasting` `visual explanation`
+Published in the *Findings of the Association for Computational Linguistics: EMNLP 2025*.
 
-</td>
-<td width="50%" valign="top">
-
-### [DQN CarRacing Agent](https://github.com/ScDomi/rl-car-racing-dqn)
-
-Pixels in, steering out. A PyTorch agent learning where not to die, with replay memory and inspectable reward traces.
-
-`PyTorch` `Gymnasium` `reinforcement learning`
-
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-
-### [EMNIST Deep Learning](https://github.com/ScDomi/emnist-deep-learning-showcase)
-
-Modular CNN and transfer-learning experiments with explicit evaluation, tuning and reproducible checks.
-
-`PyTorch` `Optuna` `computer vision` `evaluation`
+[paper](https://aclanthology.org/2025.findings-emnlp.605/) · [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.605)
 
 </td>
 <td width="50%" valign="top">
 
-### [Math & CS Foundations](https://github.com/ScDomi/math-cs-foundations)
+### [3,300+ accepted solutions](https://leetcode.com/u/ScDomi/)
 
-Algorithms, logic, typed object models and small simulations — the less glamorous machinery everything else sits on.
+Algorithmic practice at a scale where recurring structures become instinct.
 
-`Java` `Prolog` `C++` `Python`
+`849 easy` `1,689 medium` `798 hard`
 
 </td>
 </tr>
 </table>
 
-## research signal
+## systems built with others
 
-Published work on **prompt-moderated LLMs for tertiary mathematics tutoring**: AI for learning with educational context and evaluation, not just prompt-demo energy.
+<table>
+<tr>
+<td width="50%" valign="top">
 
-→ **[ACL Anthology profile](https://aclanthology.org/people/dominik-schwagerl/)**
+### [MergeLens](https://github.com/TimoGraef/BDT-2026WS-TeamBlau-MergeLens)
 
-## operating range
+Collaborative pull-request evaluation system. My work includes the maintainer interface, frontend CI, requirements and architecture, and backend test infrastructure.
+
+`React` `CI` `testing` `software architecture`
+
+</td>
+<td width="50%" valign="top">
+
+### [InfluenzaConnect](https://github.com/cyberlytics/InfluenzaConnect)
+
+Team-built web platform for influencer-marketing workflows, accompanied by an institutional technical report.
+
+`React` `Flask` `REST` `36 commits`
+
+[technical report](https://doi.org/10.13140/RG.2.2.25490.47041)
+
+</td>
+</tr>
+</table>
+
+## built from first principles
+
+Before generative coding assistants became part of my workflow, I built the machinery by hand:
 
 ```text
-AI / ML          evaluation · computer vision · reinforcement learning
-Data             forecasting · traces · visual explanation
-Systems          automation · reproducibility · local-first workflows
-Interfaces       simulations · technical storytelling · strange useful tools
-Research         AI for learning · mathematical reasoning · learning analytics
-Problem solving  algorithms · data structures · 1,900+ LeetCode problems
+emergence           Langton-style automata · turmites · local rules, global patterns
+search              minimax · adversarial decision-making · graph exploration
+concurrency         Java threads · synchronization · parallel prime computation
+symbolic reasoning  Prolog · constraints · declarative search
+systems             C++ object models · file boundaries · explicit state
+machine learning    neural models · reinforcement learning · evaluation
 ```
 
-The tools change with the problem. Python and PyTorch show up often; TypeScript, React, pandas, scikit-learn, SQL, Three.js, Java, C++ and Prolog appear when they earn their place.
+That layer still matters. AI changes the speed and scale of the work; it does not replace the judgment underneath it.
+
+## the public layer
+
+The next artifacts are being rebuilt around one standard: they must explain themselves, reproduce themselves and survive inspection.
+
+- reinforcement learning with verified PPO and dynamic-gridworld results
+- reproducible deep-learning and transformer experiments
+- public-data analysis with explicit provenance
+- emergent systems and cellular automata
+- embedded systems and physical interaction
+
+No raw university submissions. No private datasets. No internal infrastructure presented as portfolio theatre.
+
+Not everything useful belongs in public. What is here is what can stand on its own.
 
 <div align="center">
 
 ---
 
-**[scryx](https://scdomi.github.io/)** · **[LeetCode · 1,900+ solved](https://leetcode.com/u/ScDomi/)** · **[research](https://aclanthology.org/people/dominik-schwagerl/)** · **[repositories](https://github.com/ScDomi?tab=repositories)**
+**[research](https://aclanthology.org/2025.findings-emnlp.605/)** · **[LeetCode](https://leetcode.com/u/ScDomi/)** · **[Kaggle](https://www.kaggle.com/scdomi)** · **[repositories](https://github.com/ScDomi?tab=repositories)**
 
-<sub>fewer things. more signal per thing.</sub>
+<sub>inside, made visible — only where visibility earns its place.</sub>
 
 </div>
