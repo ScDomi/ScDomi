@@ -1,61 +1,93 @@
 <div align="center">
 
-<sub>scryx / Dominik Schwagerl</sub>
+<img src="assets/scryx-header.svg" alt="scryx — rules are defaults, not truth" width="100%">
 
-# rules are defaults, not truth.
+<br>
 
-**scientific in method. free in thought.**
+[![EMNLP 2025](https://img.shields.io/badge/EMNLP_2025-PUBLISHED-0a0710?style=for-the-badge&logo=semanticweb&logoColor=B99AFF)](https://aclanthology.org/2025.findings-emnlp.605/)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-3300%2B_SOLVED-0a0710?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ScDomi/)
+[![scryx](https://img.shields.io/badge/ENTER_SCRYX-SYSTEM_SURFACE-0a0710?style=for-the-badge&logo=githubpages&logoColor=47E6D1)](https://scdomi.github.io/)
+[![Kaggle](https://img.shields.io/badge/KAGGLE-SCDOMI-0a0710?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/scdomi)
 
-I build across machine intelligence, data, algorithms and physical systems — looking past the interface until the assumptions underneath become visible.
-
-[![EMNLP 2025](https://img.shields.io/badge/EMNLP_2025-PUBLISHED-050505?style=for-the-badge&logo=semanticweb&logoColor=8B5CF6)](https://aclanthology.org/2025.findings-emnlp.605/)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-3300%2B_SOLVED-050505?style=for-the-badge&logo=leetcode&logoColor=FFA116)](https://leetcode.com/u/ScDomi/)
-[![Kaggle](https://img.shields.io/badge/KAGGLE-SCRYX-050505?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/scdomi)
+**AI researcher · systems builder · algorithm obsessive · hacker at heart**
 
 </div>
 
 ---
 
-I care about the machinery beneath the label: how a model learns, where a system fails, which rules shape its behaviour, and what happens when those rules are changed.
+## the philosophy
 
-Science gives me a way to test reality. It does not tell me where thought has to stop.
+I grew up loving the mythology of hackers: not the hoodie, the green text or the performance — the idea that a system is never only what its interface claims it is.
 
-## proof, not positioning
+That instinct stayed. Today it looks less like movie magic and more like research, code, traces, failure analysis and very late nights. I want to understand the machinery beneath the label: **which assumptions shape a system, where its limits come from, and what changes when the default is no longer treated as law.**
+
+> ### rules are defaults, not truth.
+> I am scientific in method, but free in thought. Evidence matters. So does refusing to confuse convention with reality.
+
+I build to make hidden machinery inspectable — models, algorithms, distributed systems, simulations, physical interfaces. Not everything I build belongs in public. The work shown here is the **proof layer**: enough to demonstrate range and depth without turning private research, university infrastructure or unfinished ideas into portfolio theatre.
+
+```text
+observe the surface  →  trace the mechanism  →  question the default  →  build the evidence
+```
+
+## signals that survive inspection
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### [EMNLP 2025](https://aclanthology.org/2025.findings-emnlp.605/)
+### 🜁 [Published at EMNLP 2025](https://aclanthology.org/2025.findings-emnlp.605/)
 
 Co-author of **“On the Effectiveness of Prompt-Moderated LLMs for Math Tutoring at the Tertiary Level.”**
 
-Published in the *Findings of the Association for Computational Linguistics: EMNLP 2025*.
+Not “AI tutor magic” — educational context, moderation, evaluation and failure modes.
 
 [paper](https://aclanthology.org/2025.findings-emnlp.605/) · [DOI](https://doi.org/10.18653/v1/2025.findings-emnlp.605)
 
 </td>
 <td width="50%" valign="top">
 
-### [3,300+ accepted solutions](https://leetcode.com/u/ScDomi/)
+### ⌁ [3,300+ accepted solutions](https://leetcode.com/u/ScDomi/)
 
-Algorithmic practice at a scale where recurring structures become instinct.
+Algorithmic practice at a scale where recurring structures stop being trivia and become instinct.
 
-`849 easy` `1,689 medium` `798 hard`
+`849 easy` · `1,689 medium` · `798 hard`
+
+Search, graphs, dynamic programming, number theory, data structures and the occasional unreasonable problem at 03:00.
 
 </td>
 </tr>
 </table>
 
-## systems built with others
+## selected systems
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
+### [EMNIST Deep Learning](https://github.com/ScDomi/emnist-deep-learning-showcase)
+
+Transfer learning and modular CNN experiments on the official EMNIST dataset, with explicit evaluation and reproducibility as the point — not decorative accuracy claims.
+
+`Python` `PyTorch` `CNNs` `transfer learning`
+
+</td>
+<td width="50%" valign="top">
+
+### [Math & CS Foundations](https://github.com/ScDomi/math-cs-foundations)
+
+The machinery I built before generative coding AI entered my workflow: search, symbolic reasoning, concurrency, typed object models and small simulations.
+
+`Java` `Prolog` `C++` `Python`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### [MergeLens](https://github.com/TimoGraef/BDT-2026WS-TeamBlau-MergeLens)
 
-Collaborative pull-request evaluation system. My work includes the maintainer interface, frontend CI, requirements and architecture, and backend test infrastructure.
+A collaborative pull-request evaluation system. My work spans the maintainer interface, frontend CI, requirements and architecture, and backend test infrastructure.
 
 `React` `CI` `testing` `software architecture`
 
@@ -64,9 +96,9 @@ Collaborative pull-request evaluation system. My work includes the maintainer in
 
 ### [InfluenzaConnect](https://github.com/cyberlytics/InfluenzaConnect)
 
-Team-built web platform for influencer-marketing workflows, accompanied by an institutional technical report.
+Team-built influencer-marketing platform with a Flask/React architecture and an institutional technical report. I contributed 36 commits across the system.
 
-`React` `Flask` `REST` `36 commits`
+`React` `Flask` `REST` `team engineering`
 
 [technical report](https://doi.org/10.13140/RG.2.2.25490.47041)
 
@@ -74,41 +106,61 @@ Team-built web platform for influencer-marketing workflows, accompanied by an in
 </tr>
 </table>
 
-## built from first principles
-
-Before generative coding assistants became part of my workflow, I built the machinery by hand:
+## range, without the logo wall
 
 ```text
-emergence           Langton-style automata · turmites · local rules, global patterns
-search              minimax · adversarial decision-making · graph exploration
-concurrency         Java threads · synchronization · parallel prime computation
-symbolic reasoning  Prolog · constraints · declarative search
-systems             C++ object models · file boundaries · explicit state
-machine learning    neural models · reinforcement learning · evaluation
+machine intelligence   PyTorch · transformers · CNNs · RL · evaluation
+algorithms             3,300+ accepted problems · search · graphs · DP · number theory
+data                    pandas · forecasting · experiment design · visual explanation
+systems                 RPC · COM/DCOM · .NET Framework · Android · CI · distributed boundaries
+foundations             Java concurrency · C++ · Prolog · minimax · cellular automata
+interfaces              React · Flask · Three.js · simulations · hardware-facing tools
 ```
 
-That layer still matters. AI changes the speed and scale of the work; it does not replace the judgment underneath it.
+The language is not the identity. The ability to move between abstractions is.
 
-## the public layer
+<details>
+<summary><b>the earlier layer — built by hand</b></summary>
+<br>
 
-The next artifacts are being rebuilt around one standard: they must explain themselves, reproduce themselves and survive inspection.
+Before code generation became normal, I learned by implementing the mechanism myself:
 
-- reinforcement learning with verified PPO and dynamic-gridworld results
-- reproducible deep-learning and transformer experiments
-- public-data analysis with explicit provenance
-- emergent systems and cellular automata
-- embedded systems and physical interaction
+- adversarial search through Minimax and game-playing agents
+- concurrency and parallel prime computation in Java
+- symbolic and constraint-based reasoning in Prolog
+- explicit state and object models in C++
+- Langton-style automata, turmites and emergent behaviour
+- classical ML, neural networks and reinforcement learning pipelines
 
-No raw university submissions. No private datasets. No internal infrastructure presented as portfolio theatre.
+Those projects are being curated rather than dumped online. Their value is not nostalgia. They prove that the judgment underneath the modern toolchain existed before the toolchain became fast.
 
-Not everything useful belongs in public. What is here is what can stand on its own.
+</details>
+
+## next surfaces
+
+The public layer is expanding with sanitized, independently understandable artifacts from current work:
+
+- acoustic keyboard side-channel analysis with machine learning
+- cross-boundary communication across RPC, COM/DCOM, .NET Framework and Android
+- reproducible transformer and reinforcement-learning experiments
+- emergent systems, embedded devices and physical interaction
+
+Only owned code, safe data and self-contained demonstrations make that transition. **No lecture material, raw university submissions, private datasets or internal study infrastructure.**
+
+## what `scryx` means here
+
+`scryx` is not a claim that I am a movie hacker. It is the part of me that still wants to open the box.
+
+I distrust polished outputs without traces. I like systems that reveal their rules. I care about the tension between intelligence and control, convenience and autonomy, models and the realities they compress. The world is full of defaults inherited from people, institutions and machines; some are useful, some are obsolete, and some survive only because nobody inspects them.
+
+So I inspect them.
 
 <div align="center">
 
 ---
 
-**[research](https://aclanthology.org/2025.findings-emnlp.605/)** · **[LeetCode](https://leetcode.com/u/ScDomi/)** · **[Kaggle](https://www.kaggle.com/scdomi)** · **[repositories](https://github.com/ScDomi?tab=repositories)**
+**[scryx](https://scdomi.github.io/)** · **[research](https://aclanthology.org/2025.findings-emnlp.605/)** · **[LeetCode](https://leetcode.com/u/ScDomi/)** · **[Kaggle](https://www.kaggle.com/scdomi)** · **[repositories](https://github.com/ScDomi?tab=repositories)**
 
-<sub>inside, made visible — only where visibility earns its place.</sub>
+<sub>surface of the machine. proof over posture.</sub>
 
 </div>

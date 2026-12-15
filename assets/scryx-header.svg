@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-label="scryx — rules are defaults, not truth">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050508"/><stop offset=".55" stop-color="#0b0714"/><stop offset="1" stop-color="#03090b"/></linearGradient>
+    <radialGradient id="violet"><stop stop-color="#9b6cff" stop-opacity=".4"/><stop offset="1" stop-color="#9b6cff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#47e6d1" stop-opacity=".25"/><stop offset="1" stop-color="#47e6d1" stop-opacity="0"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".035"/></pattern>
+  </defs>
+  <rect width="1200" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="360" rx="24" fill="url(#grid)"/>
+  <ellipse cx="250" cy="120" rx="360" ry="260" fill="url(#violet)"/>
+  <ellipse cx="1050" cy="300" rx="330" ry="240" fill="url(#cyan)"/>
+  <g fill="none" stroke="#a982ff" stroke-opacity=".55">
+    <path d="M62 275C176 198 220 314 340 234S530 177 628 242 807 303 923 218 1082 184 1145 110"/>
+    <path d="M60 292C182 235 241 334 351 265S527 211 633 265 820 320 930 249 1087 213 1144 143" stroke-opacity=".2"/>
+  </g>
+  <g fill="#d9c9ff" filter="url(#glow)"><circle cx="62" cy="275" r="3"/><circle cx="340" cy="234" r="3"/><circle cx="628" cy="242" r="3"/><circle cx="923" cy="218" r="3"/><circle cx="1145" cy="110" r="3"/></g>
+  <text x="64" y="72" fill="#8f859f" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="17" letter-spacing="3">SCRYX / DOMINIK SCHWAGERL</text>
+  <text x="60" y="171" fill="#f5f1ff" font-family="Inter,Arial,sans-serif" font-size="70" font-weight="700" letter-spacing="-3">rules are defaults,</text>
+  <text x="60" y="244" fill="#b99aff" font-family="Inter,Arial,sans-serif" font-size="70" font-weight="700" letter-spacing="-3">not truth.</text>
+  <text x="66" y="319" fill="#9d97a7" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="16" letter-spacing="1">SCIENTIFIC IN METHOD  /  FREE IN THOUGHT  /  PROOF OVER POSTURE</text>
+  <g transform="translate(1050 50)" stroke="#65e7d5" fill="none" stroke-width="2" opacity=".8">
+    <path d="M0 30 25 0l25 30-25 30Z"/><path d="m25 0 25 60M0 30h50" opacity=".35"/>
+  </g>
+</svg>
