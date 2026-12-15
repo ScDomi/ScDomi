@@ -9,7 +9,7 @@
 [![scryx](https://img.shields.io/badge/ENTER_SCRYX-SYSTEM_SURFACE-0a0710?style=for-the-badge&logo=githubpages&logoColor=47E6D1)](https://scdomi.github.io/)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-SCDOMI-0a0710?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/scdomi)
 
-**AI researcher · systems builder · algorithm obsessive · hacker at heart**
+**AI researcher · system hacker · algorithm obsessive · builder across boundaries**
 
 </div>
 
@@ -17,9 +17,9 @@
 
 ## the philosophy
 
-I grew up loving the mythology of hackers: not the hoodie, the green text or the performance — the idea that a system is never only what its interface claims it is.
+I hack systems: I take them apart until their hidden assumptions become visible, then recombine what I learn into something sharper.
 
-That instinct stayed. Today it looks less like movie magic and more like research, code, traces, failure analysis and very late nights. I want to understand the machinery beneath the label: **which assumptions shape a system, where its limits come from, and what changes when the default is no longer treated as law.**
+That instinct runs through everything I build. Research gives it discipline. Code gives it form. Traces and failure analysis keep it honest. I move between models, algorithms, distributed systems and physical interfaces because the interesting part is rarely confined to one layer.
 
 > ### rules are defaults, not truth.
 > I am scientific in method, but free in thought. Evidence matters. So does refusing to confuse convention with reality.
@@ -147,13 +147,13 @@ The public layer is expanding with sanitized, independently understandable artif
 
 Only owned code, safe data and self-contained demonstrations make that transition. **No lecture material, raw university submissions, private datasets or internal study infrastructure.**
 
-## what `scryx` means here
+## `scryx`
 
-`scryx` is not a claim that I am a movie hacker. It is the part of me that still wants to open the box.
+`scryx` is my public signature: the system hacker, researcher and builder behind the artifacts on this page.
 
-I distrust polished outputs without traces. I like systems that reveal their rules. I care about the tension between intelligence and control, convenience and autonomy, models and the realities they compress. The world is full of defaults inherited from people, institutions and machines; some are useful, some are obsolete, and some survive only because nobody inspects them.
+I open black boxes. I follow signals across abstraction boundaries. I test where systems break, question the assumptions they inherited and build interfaces that expose what would otherwise stay hidden. I care about intelligence and control, autonomy and convenience, models and the realities they compress.
 
-So I inspect them.
+The world is full of defaults inherited from people, institutions and machines. I inspect them, keep the ones that survive contact with evidence, and rewrite the ones that do not.
 
 <div align="center">
 
