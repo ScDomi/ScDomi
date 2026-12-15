@@ -9,7 +9,7 @@
 [![scryx](https://img.shields.io/badge/ENTER_SCRYX-SYSTEM_SURFACE-0a0710?style=for-the-badge&logo=githubpages&logoColor=47E6D1)](https://scdomi.github.io/)
 [![Kaggle](https://img.shields.io/badge/KAGGLE-SCDOMI-0a0710?style=for-the-badge&logo=kaggle&logoColor=20BEFF)](https://www.kaggle.com/scdomi)
 
-**AI researcher · system hacker · algorithm obsessive · builder across boundaries**
+**AI researcher · systems thinker · algorithm obsessive · builder across boundaries**
 
 </div>
 
